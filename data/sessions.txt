@@ -1,0 +1,10 @@
+S001,Opening Keynote,Welcome and introduction to the summit,2024-03-15T09:00:00,Main Hall,500,E001,P001;P006
+S002,AI Panel Discussion,Future of artificial intelligence,2024-03-15T11:00:00,Conference Room A,200,E001,P002;P012
+S003,Marketing Strategies,Digital marketing best practices,2024-03-20T10:00:00,Training Room A,50,E002,P003;P007
+S004,Spring Symphony,Classical music performance,2024-03-25T19:00:00,Main Stage,1000,E003,P004
+S005,Modern Art Showcase,Contemporary art exhibition,2024-04-01T18:00:00,Gallery Hall,150,E004,P005
+S006,Business Innovation,Innovation strategies for growth,2024-04-10T08:00:00,Business Hall,300,E005,P001;P008
+S007,Leadership Workshop,Developing leadership skills,2024-04-10T14:00:00,Workshop Room,40,E005,P002;P009
+S008,Photography Basics,Introduction to photography,2024-04-15T14:00:00,Studio B,25,E006,P003;P015
+S009,Jazz Performance,Live jazz music,2024-04-20T20:00:00,Jazz Stage,200,E007,P004;P010
+S010,Science Innovations,Latest scientific discoveries,2024-04-25T10:00:00,Exhibition Hall,250,E008,P005;P011

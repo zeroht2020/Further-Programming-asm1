@@ -1,0 +1,15 @@
+P001,Dr. Alan Thompson,1975-03-20,alan.t@university.edu,555-1001,KEYNOTE_SPEAKER,S001;S006
+P002,Prof. Maria Chen,1980-07-15,maria.c@tech.com,555-1002,PANELIST,S002;S007
+P003,John Roberts,1978-11-08,j.roberts@corp.com,555-1003,MODERATOR,S003;S008
+P004,Sarah Williams,1982-05-22,s.williams@startup.io,555-1004,WORKSHOP_LEADER,S004;S009
+P005,Dr. Kim Park,1976-09-30,kim.p@research.org,555-1005,GUEST_SPEAKER,S005;S010
+P006,Michael Foster,1984-02-14,m.foster@media.net,555-1006,KEYNOTE_SPEAKER,S001;S002
+P007,Lisa Chang,1979-06-28,l.chang@finance.com,555-1007,PANELIST,S003;S004
+P008,David Brown,1981-12-05,d.brown@consult.co,555-1008,MODERATOR,S005;S006
+P009,Emma Watson,1983-04-18,e.watson@design.io,555-1009,WORKSHOP_LEADER,S007;S008
+P010,Robert Lee,1977-08-25,r.lee@legal.com,555-1010,GUEST_SPEAKER,S009;S010
+P011,Jennifer Adams,1985-01-10,j.adams@health.org,555-1011,KEYNOTE_SPEAKER,S001;S003
+P012,Carlos Martinez,1980-10-07,c.martinez@edu.net,555-1012,PANELIST,S002;S005
+P013,Nancy White,1978-03-29,n.white@arts.org,555-1013,MODERATOR,S004;S007
+P014,Steven Green,1982-07-16,s.green@sports.com,555-1014,WORKSHOP_LEADER,S006;S009
+P015,Amy Johnson,1981-11-23,a.johnson@music.edu,555-1015,GUEST_SPEAKER,S008;S010
